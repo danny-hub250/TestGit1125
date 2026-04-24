@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홍길동 - 개인 프로필</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- 상단 네비게이션 -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <i class="fab fa-linkedin"></i>
+        <span>LinkedIn</span>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-outline">메시지 보내기</button>
+        <button class="btn-primary">연결하기</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- 프로필 카드 -->
+    <section class="profile-card">
+      <div class="cover-photo">
+        <div class="cover-gradient"></div>
+      </div>
+      <div class="profile-body">
+        <div class="avatar-wrap">
+          <div class="avatar">
+            <span class="avatar-initials">홍</span>
+          </div>
+          <div class="online-badge"></div>
+        </div>
+        <div class="profile-info">
+          <div class="profile-main">
+            <h1 class="profile-name">홍길동</h1>
+            <p class="profile-headline">풀스택 개발자 | React · Node.js · AWS | 스타트업 & 엔터프라이즈 경험 5년+</p>
+            <div class="profile-meta">
+              <span><i class="fas fa-map-marker-alt"></i> 서울특별시, 대한민국</span>
+              <span><i class="fas fa-building"></i> (주)테크스타트</span>
+              <span><i class="fas fa-graduation-cap"></i> 한국대학교 컴퓨터공학</span>
+            </div>
+            <div class="profile-stats">
+              <div class="stat">
+                <span class="stat-num">500<span class="plus">+</span></span>
+                <span class="stat-label">인맥</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-num">48</span>
+                <span class="stat-label">게시글</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-num">1.2K</span>
+                <span class="stat-label">프로필 조회</span>
+              </div>
+            </div>
+          </div>
+          <div class="profile-actions">
+            <button class="btn-primary btn-lg"><i class="fas fa-user-plus"></i> 연결하기</button>
+            <button class="btn-outline btn-lg"><i class="fas fa-envelope"></i> 메시지</button>
+            <button class="btn-icon"><i class="fas fa-ellipsis-h"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="content-grid">
+      <div class="left-col">
+        <!-- 소개 -->
+        <section class="card" id="about">
+          <h2 class="section-title">소개</h2>
+          <p class="about-text">
+            안녕하세요! 5년 이상의 경험을 보유한 풀스택 개발자 홍길동입니다.<br><br>
+            사용자 중심의 서비스를 만드는 것을 좋아하며, 복잡한 문제를 단순하고 우아한 코드로 해결하는 것에 보람을 느낍니다.
+            스타트업부터 대기업까지 다양한 환경에서 프로젝트를 리드해왔으며, 팀 문화와 코드 품질 모두를 중요하게 생각합니다.
+          </p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-code"></i> React</span>
+            <span class="tag"><i class="fas fa-server"></i> Node.js</span>
+            <span class="tag"><i class="fab fa-aws"></i> AWS</span>
+            <span class="tag"><i class="fas fa-database"></i> PostgreSQL</span>
+            <span class="tag"><i class="fab fa-docker"></i> Docker</span>
+            <span class="tag"><i class="fab fa-python"></i> Python</span>
+          </div>
+        </section>
+
+        <!-- 경력 -->
+        <section class="card" id="experience">
+          <h2 class="section-title">경력</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-icon company-icon" style="background:#0a66c2;">TS</div>
+              <div class="timeline-content">
+                <div class="timeline-header">
+                  <div>
+                    <h3 class="job-title">시니어 풀스택 개발자</h3>
+                    <p class="company-name">(주)테크스타트 · 정규직</p>
+                  </div>
+                  <span class="badge badge-current">현재</span>
+                </div>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2022년 3월 – 현재 · 2년 1개월</p>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> 서울특별시</p>
+                <ul class="timeline-desc">
+                  <li>React + TypeScript 기반 SaaS 플랫폼 개발 및 유지보수</li>
+                  <li>마이크로서비스 아키텍처 설계 및 AWS 인프라 운영</li>
+                  <li>개발팀 5명 리드, 코드 리뷰 문화 정착</li>
+                  <li>서비스 응답속도 40% 개선, 월간 활성 사용자 3만 명 달성</li>
+                </ul>
+                <div class="timeline-skills">
+                  <span class="skill-badge">React</span>
+                  <span class="skill-badge">TypeScript</span>
+                  <span class="skill-badge">Node.js</span>
+                  <span class="skill-badge">AWS</span>
+                  <span class="skill-badge">PostgreSQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-icon company-icon" style="background:#e63946;">GC</div>
+              <div class="timeline-content">
+                <h3 class="job-title">풀스택 개발자</h3>
+                <p class="company-name">그로우컴퍼니 · 정규직</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2020년 1월 – 2022년 2월 · 2년 2개월</p>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> 서울특별시</p>
+                <ul class="timeline-desc">
+                  <li>Vue.js 기반 전자상거래 플랫폼 개발</li>
+                  <li>결제 시스템 연동 (토스페이, 카카오페이)</li>
+                  <li>REST API 설계 및 Django 백엔드 개발</li>
+                </ul>
+                <div class="timeline-skills">
+                  <span class="skill-badge">Vue.js</span>
+                  <span class="skill-badge">Django</span>
+                  <span class="skill-badge">Python</span>
+                  <span class="skill-badge">MySQL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-icon company-icon" style="background:#2d6a4f;">DS</div>
+              <div class="timeline-content">
+                <h3 class="job-title">주니어 프론트엔드 개발자</h3>
+                <p class="company-name">디지털솔루션 · 정규직</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2019년 1월 – 2019년 12월 · 1년</p>
+                <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> 성남시 분당구</p>
+                <ul class="timeline-desc">
+                  <li>HTML/CSS/JavaScript 기반 웹 UI 개발</li>
+                  <li>반응형 웹 디자인 구현</li>
+                </ul>
+                <div class="timeline-skills">
+                  <span class="skill-badge">HTML</span>
+                  <span class="skill-badge">CSS</span>
+                  <span class="skill-badge">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 학력 -->
+        <section class="card" id="education">
+          <h2 class="section-title">학력</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-icon edu-icon"><i class="fas fa-university"></i></div>
+              <div class="timeline-content">
+                <h3 class="job-title">한국대학교</h3>
+                <p class="company-name">컴퓨터공학과 · 공학사</p>
+                <p class="timeline-date"><i class="fas fa-calendar"></i> 2014년 3월 – 2018년 8월</p>
+                <ul class="timeline-desc">
+                  <li>졸업논문: 딥러닝 기반 자연어처리 감성분석</li>
+                  <li>알고리즘 스터디 그룹 운영</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 프로젝트 -->
+        <section class="card" id="projects">
+          <h2 class="section-title">프로젝트</h2>
+          <div class="project-grid">
+            <div class="project-card">
+              <div class="project-thumb" style="background: linear-gradient(135deg,#0a66c2,#00a0dc);">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <div class="project-info">
+                <h3 class="project-name">대시보드 SaaS 플랫폼</h3>
+                <p class="project-desc">실시간 데이터 시각화 및 분석 SaaS 플랫폼. React + D3.js + Node.js + AWS 기반.</p>
+                <div class="project-meta">
+                  <span class="badge badge-blue">진행 중</span>
+                  <span class="project-date">2023년 6월 –</span>
+                </div>
+                <div class="timeline-skills">
+                  <span class="skill-badge">React</span>
+                  <span class="skill-badge">D3.js</span>
+                  <span class="skill-badge">AWS</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-thumb" style="background: linear-gradient(135deg,#e63946,#f4a261);">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="project-info">
+                <h3 class="project-name">오픈소스 커머스 엔진</h3>
+                <p class="project-desc">플러그인 기반 확장 가능한 오픈소스 쇼핑몰 엔진. GitHub Star 1.2K.</p>
+                <div class="project-meta">
+                  <span class="badge badge-green">완료</span>
+                  <span class="project-date">2022년 1월 – 2023년 5월</span>
+                </div>
+                <div class="timeline-skills">
+                  <span class="skill-badge">Node.js</span>
+                  <span class="skill-badge">MongoDB</span>
+                  <span class="skill-badge">Docker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="right-col">
+        <!-- 스킬 -->
+        <section class="card" id="skills">
+          <h2 class="section-title">기술 스택</h2>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h4 class="skill-group-title"><i class="fas fa-laptop-code"></i> 프론트엔드</h4>
+              <div class="skill-list">
+                <div class="skill-row"><span>React / Next.js</span><div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div><span class="skill-pct">92%</span></div>
+                <div class="skill-row"><span>TypeScript</span><div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div><span class="skill-pct">88%</span></div>
+                <div class="skill-row"><span>Vue.js</span><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div><span class="skill-pct">75%</span></div>
+                <div class="skill-row"><span>CSS / Tailwind</span><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div><span class="skill-pct">85%</span></div>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4 class="skill-group-title"><i class="fas fa-server"></i> 백엔드</h4>
+              <div class="skill-list">
+                <div class="skill-row"><span>Node.js / Express</span><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div><span class="skill-pct">90%</span></div>
+                <div class="skill-row"><span>Python / Django</span><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div><span class="skill-pct">80%</span></div>
+                <div class="skill-row"><span>PostgreSQL</span><div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div><span class="skill-pct">82%</span></div>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4 class="skill-group-title"><i class="fas fa-cloud"></i> 인프라 / DevOps</h4>
+              <div class="skill-list">
+                <div class="skill-row"><span>AWS (EC2/S3/RDS)</span><div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div><span class="skill-pct">78%</span></div>
+                <div class="skill-row"><span>Docker / Kubernetes</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div><span class="skill-pct">70%</span></div>
+                <div class="skill-row"><span>GitHub Actions</span><div class="skill-bar"><div class="skill-fill" style="width:83%"></div></div><span class="skill-pct">83%</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 자격증 -->
+        <section class="card" id="certifications">
+          <h2 class="section-title">자격증</h2>
+          <div class="cert-list">
+            <div class="cert-item">
+              <div class="cert-icon" style="background:#f90;"><i class="fab fa-aws"></i></div>
+              <div class="cert-info">
+                <h4>AWS Certified Solutions Architect</h4>
+                <p>Amazon Web Services · 2023년 취득</p>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon" style="background:#326ce5;"><i class="fas fa-dharmachakra"></i></div>
+              <div class="cert-info">
+                <h4>CKA (Certified Kubernetes Administrator)</h4>
+                <p>CNCF · 2022년 취득</p>
+              </div>
+            </div>
+            <div class="cert-item">
+              <div class="cert-icon" style="background:#0a66c2;"><i class="fas fa-code"></i></div>
+              <div class="cert-info">
+                <h4>정보처리기사</h4>
+                <p>한국산업인력공단 · 2018년 취득</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 언어 -->
+        <section class="card" id="languages">
+          <h2 class="section-title">언어</h2>
+          <div class="lang-list">
+            <div class="lang-item">
+              <span class="lang-flag">🇰🇷</span>
+              <div class="lang-info">
+                <span class="lang-name">한국어</span>
+                <span class="lang-level">원어민</span>
+              </div>
+              <div class="lang-dots">
+                <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span>
+              </div>
+            </div>
+            <div class="lang-item">
+              <span class="lang-flag">🇺🇸</span>
+              <div class="lang-info">
+                <span class="lang-name">영어</span>
+                <span class="lang-level">업무 회화 가능</span>
+              </div>
+              <div class="lang-dots">
+                <span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 연락처 -->
+        <section class="card" id="contact">
+          <h2 class="section-title">연락처</h2>
+          <div class="contact-list">
+            <a class="contact-item" href="mailto:hong@example.com">
+              <div class="contact-icon" style="background:#ea4335;"><i class="fas fa-envelope"></i></div>
+              <span>hong@example.com</span>
+            </a>
+            <a class="contact-item" href="#">
+              <div class="contact-icon" style="background:#0a66c2;"><i class="fab fa-linkedin"></i></div>
+              <span>linkedin.com/in/honggildong</span>
+            </a>
+            <a class="contact-item" href="#">
+              <div class="contact-icon" style="background:#333;"><i class="fab fa-github"></i></div>
+              <span>github.com/honggildong</span>
+            </a>
+            <a class="contact-item" href="#">
+              <div class="contact-icon" style="background:#1da1f2;"><i class="fab fa-twitter"></i></div>
+              <span>@honggildong_dev</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 홍길동 · Built with ❤️</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
